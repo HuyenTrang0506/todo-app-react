@@ -1,0 +1,84 @@
+.add-task-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.add-task-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.add-task-header {
+  margin-bottom: 32px;
+}
+
+.back-button {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #1890ff;
+}
+
+.header-content {
+  text-align: center;
+}
+
+.page-title {
+  margin: 0 0 8px 0 !important;
+  color: #1890ff;
+}
+
+.add-task-form {
+  margin-top: 24px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #262626;
+  font-size: 16px;
+}
+
+.task-input {
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.form-actions {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.cancel-button {
+  min-width: 120px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.save-button {
+  min-width: 160px;
+  height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.guide-card {
+  margin-top: 24px;
+  background-color: #f6ffed;
+  border: 1px solid #b7eb8f;
+}
+
+.guide-title {
+  margin: 0 0 12px 0 !important;
+  color: #389e0d;
+}
+
+.guide-list {
+  margin: 0;
+  padding-left: 20px;
+  color: #595959;
+}
+
+.guide-list li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
